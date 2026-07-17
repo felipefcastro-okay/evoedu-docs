@@ -23,3 +23,5 @@ O importador converte blocos GitBook, imagens e metadados para o formato do Star
 ## Deploy
 
 O `Dockerfile` gera o site estático e o publica com Nginx na porta 80. O healthcheck está disponível em `/health`.
+
+O Coolify acompanha a branch `main` através da GitHub App instalada. Cada merge dispara um novo deploy diretamente, sem GitHub Actions.
