@@ -10,3 +10,4 @@
 
 - Este site não usa banco de dados: o conteúdo é compilado a partir dos arquivos Markdown.
 - O serviço usa a porta 80 e expõe `/health`. O domínio público esperado é `https://docs.evoedu.cc`.
+- A fonte do deploy é a GitHub App do Coolify acompanhando `main`; não adicionar um workflow redundante apenas para acionar o deploy.
